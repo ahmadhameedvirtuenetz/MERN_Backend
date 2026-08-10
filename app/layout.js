@@ -1,5 +1,6 @@
 import './globals.css';
 import 'highlight.js/styles/github-dark.css';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata = {
   title: 'MERN Backend Documentation',
@@ -21,6 +22,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className="min-h-screen bg-[#0a0a0b] text-white antialiased">
         {children}
+        <Analytics />
       </body>
     </html>
   );
